@@ -124,7 +124,6 @@ function StepConfirm({ onSent }) {
       {err && <p className="text-kumkum" role="alert">{err}</p>}
       <motion.button whileTap={{ scale: 0.97 }} className="btn !bg-[#1fa855] !text-white !shadow-[0_10px_25px_#1fa85566] !animate-none">💬 Confirm on WhatsApp</motion.button>
       <p className="text-center text-xs text-slate-500">🔒 Nothing is charged here. We confirm availability and the final tariff on WhatsApp before you pay.</p>
-      <a href={`tel:${SITE.phone}`} className="text-center text-sm font-semibold text-night underline">Prefer to talk? Call {SITE.phoneDisplay}</a>
     </form>
   )
 }

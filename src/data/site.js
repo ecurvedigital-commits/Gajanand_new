@@ -7,8 +7,6 @@ export const SITE = {
   short: 'Bhakt Niwas Omkareshwar',
   phone: '+917374012691',
   phoneDisplay: '+91 73740 12691',
-  phone2: '+919549450542',
-  phone2Display: '+91 95494 50542',
   whatsapp: '917374012691',
   address: {
     street: 'Mamleshwar Rd, Brahmapuri',
@@ -23,6 +21,8 @@ export const SITE = {
   mapLink:
     'https://www.google.com/maps/search/?api=1&query=Mamleshwar+Rd+Omkareshwar+Madhya+Pradesh+450554',
   ogImage: '/og-image.jpg',
+  // Real walking distances. Fill these in (e.g. '10 min walk / 0.8 km') and they appear on the Home, Travel Guide and Hotel-near-temple pages.
+  distances: { jyotirlinga: '', mamleshwar: '' },
   lastmod: '2026-12-19',
 }
 
@@ -197,24 +197,24 @@ export const FAQS = [
   },
   {
     q: 'How do I book a room?',
-    a: 'Fill the booking form and send it on WhatsApp, or call us. We confirm availability and the final tariff before you pay anything.',
+    a: 'Fill the booking form and send it on WhatsApp. We confirm availability and the final tariff before you pay anything.',
   },
   {
     q: 'What is the starting price of a room?',
-    a: 'Non-AC rooms start from about ₹1,350 per night and AC rooms from ₹1,550. Final tariff depends on the room and dates, and we confirm it on WhatsApp.',
+    a: 'Rooms start from ₹1,550 per night (single-bed AC room). Final tariff depends on the room and dates, and we confirm it on WhatsApp.',
   },
 ]
 
 export const GALLERY = [
-  { src: '/img/hero.webp', w: 1080, h: 812, alt: 'Bhakt Niwas stay near Omkareshwar Jyotirlinga', cat: 'Sansthan' },
-  { src: '/img/about.webp', w: 640, h: 440, alt: 'Shri Gajanan Maharaj Sansthan premises', cat: 'Sansthan' },
-  { src: '/img/temple.webp', w: 550, h: 316, alt: 'Sansthan temple at Omkareshwar', cat: 'Sansthan' },
-  { src: '/img/lake.webp', w: 900, h: 676, alt: 'Lake and temple at the Sansthan', cat: 'Surroundings' },
-  { src: '/img/omkareshwar.webp', w: 900, h: 658, alt: 'Omkareshwar on the banks of the Narmada', cat: 'Surroundings' },
-  { src: '/img/gallery/om1.webp', w: 1200, h: 900, alt: 'Omkareshwar temple town', cat: 'Surroundings' },
-  { src: '/img/gallery/omkeshwar1.webp', w: 1080, h: 789, alt: 'Omkareshwar pilgrimage view', cat: 'Surroundings' },
-  { src: '/img/gallery/omkeshwar2.webp', w: 1360, h: 1020, alt: 'Narmada river at Omkareshwar', cat: 'Surroundings' },
-  ...ROOMS.map((r) => ({ src: r.img, w: r.w, h: r.h, alt: `${r.name} at Bhakt Niwas, Omkareshwar`, cat: 'Rooms' })),
+  { src: '/img/hero.webp', w: 1080, h: 812, alt: 'Bhakt Niwas stay near Omkareshwar Jyotirlinga', cat: 'Sansthan', caption: 'The Bhakt Niwas building, our home for pilgrims who come to Omkareshwar for darshan. Rooms, parking and 24x7 check-in are all on the premises.' },
+  { src: '/img/about.webp', w: 640, h: 440, alt: 'Shri Gajanan Maharaj Sansthan premises', cat: 'Sansthan', caption: 'The Sansthan premises, a peaceful campus run in the spirit of Saint Gajanan Maharaj, with space to sit quietly after a long day of darshan.' },
+  { src: '/img/temple.webp', w: 550, h: 316, alt: 'Sansthan temple at Omkareshwar', cat: 'Sansthan', caption: 'The Sansthan temple, where guests join bhajans and prayers and where the Sansthan marks festivals such as Prakatdin.' },
+  { src: '/img/lake.webp', w: 900, h: 676, alt: 'Lake and temple at the Sansthan', cat: 'Surroundings', caption: 'The lake beside the temple on the Sansthan grounds, a calm spot for an evening walk with a boat resting on the water.' },
+  { src: '/img/omkareshwar.webp', w: 900, h: 658, alt: 'Omkareshwar on the banks of the Narmada', cat: 'Surroundings', caption: 'Omkareshwar on the banks of the Narmada, with the river, the ghats and the island that holds the Jyotirlinga temple.' },
+  { src: '/img/gallery/om1.webp', w: 1200, h: 900, alt: 'Omkareshwar temple town', cat: 'Surroundings', caption: 'The temple town of Omkareshwar, busy with pilgrims, shops selling prasad and the sound of bells from morning to night.' },
+  { src: '/img/gallery/omkeshwar1.webp', w: 1080, h: 789, alt: 'Omkareshwar pilgrimage view', cat: 'Surroundings', caption: 'A view of the pilgrimage area at Omkareshwar, where thousands of devotees arrive each week to bathe in the Narmada and visit the Jyotirlinga.' },
+  { src: '/img/gallery/omkeshwar2.webp', w: 1360, h: 1020, alt: 'Narmada river at Omkareshwar', cat: 'Surroundings', caption: 'The Narmada river at Omkareshwar, wide and slow here, which pilgrims cross by footbridge or boat to reach the island.' },
+  ...ROOMS.map((r) => ({ src: r.img, w: r.w, h: r.h, alt: `${r.name} at Bhakt Niwas, Omkareshwar`, cat: 'Rooms', caption: `${r.name}, ${r.sleeps.toLowerCase()}, from ₹${r.price.toLocaleString('en-IN')} per night. ${r.blurb}` })),
 ]
 
 // cap = approximate guests per room, used only to suggest how many rooms a group needs.
@@ -252,5 +252,5 @@ export const slideSet = (s) => `${slideSrc(s, 768)} 768w, ${slideSrc(s, 1280)} 1
 
 // Extra high-resolution photos appear in the gallery too.
 GALLERY.unshift(
-  ...SLIDES.map((s) => ({ src: slideSrc(s, 1280), w: 1280, h: 720, alt: s.alt, cat: s.id.startsWith('room') ? 'Rooms' : 'Surroundings' })),
+  ...SLIDES.map((s) => ({ src: slideSrc(s, 1280), w: 1280, h: 720, alt: s.alt, cat: s.id.startsWith('room') ? 'Rooms' : 'Surroundings', caption: `${s.title}. ${s.sub}. ${s.alt}.` })),
 )

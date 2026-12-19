@@ -33,7 +33,7 @@ export default function Home() {
     <>
       <Seo
         title="Hotel in Omkareshwar near Temple | Bhakt Niwas AC Rooms"
-        description="Clean & affordable AC and Deluxe rooms near Omkareshwar Jyotirlinga Temple. Family-friendly Bhakt Niwas stay. Call or WhatsApp to book today."
+        description="Hotel in Omkareshwar near temple: clean AC & Deluxe rooms at Bhakt Niwas. Family-friendly stay. WhatsApp to book today."
         path="/"
         schema={[hotelSchema(), websiteSchema(), faqSchema(FAQS)]}
       />
@@ -113,6 +113,12 @@ export default function Home() {
               </Reveal>
             ))}
           </ul>
+          {(SITE.distances.jyotirlinga || SITE.distances.mamleshwar) && (
+            <ul className="mt-6 grid gap-1 text-lg">
+              {SITE.distances.jyotirlinga && <li>Omkareshwar Jyotirlinga temple from Bhakt Niwas: <b>{SITE.distances.jyotirlinga}</b></li>}
+              {SITE.distances.mamleshwar && <li>Mamleshwar temple from Bhakt Niwas: <b>{SITE.distances.mamleshwar}</b></li>}
+            </ul>
+          )}
           <Reveal className="mt-8"><Link to="/omkareshwar-travel-guide/" className="btn">Read the travel guide</Link></Reveal>
         </div>
       </section>
@@ -131,7 +137,7 @@ export default function Home() {
           <div>
             <Reveal as="h2" className="h2">Contact &amp; Location</Reveal>
             <Reveal as="address" className="mt-4 not-italic"><b>Bhakt Niwas</b><br />{SITE.address.street},<br />{SITE.address.locality}, {SITE.address.region} {SITE.address.postalCode}</Reveal>
-            <Reveal as="p" className="mt-3">📞 <a href={`tel:${SITE.phone}`}><b>{SITE.phoneDisplay}</b></a><br />📞 <a href={`tel:${SITE.phone2}`}><b>{SITE.phone2Display}</b></a></Reveal>
+            <Reveal as="p" className="mt-3">💬 Book and enquire on WhatsApp only</Reveal>
             <Reveal className="mt-5"><a className="btn" href={waLink()} target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></Reveal>
           </div>
           <Reveal x={40} y={0}>

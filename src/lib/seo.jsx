@@ -52,7 +52,7 @@ export const hotelSchema = () => ({
   telephone: SITE.phone,
   image: abs(SITE.ogImage),
   logo: abs('/img/logo.webp'),
-  priceRange: '₹1350 - ₹3150',
+  priceRange: '₹1550 - ₹3150',
   currenciesAccepted: 'INR',
   checkinTime: '00:00',
   checkoutTime: '23:59',
@@ -67,10 +67,6 @@ export const hotelSchema = () => ({
     postalCode: SITE.address.postalCode,
     addressCountry: SITE.address.country,
   },
-  contactPoint: [
-    { '@type': 'ContactPoint', telephone: SITE.phone, contactType: 'reservations', availableLanguage: ['en', 'hi'] },
-    { '@type': 'ContactPoint', telephone: SITE.phone2, contactType: 'customer service', availableLanguage: ['en', 'hi'] },
-  ],
   amenityFeature: FACILITIES.map((f) => ({
     '@type': 'LocationFeatureSpecification',
     name: f.title,

@@ -14,13 +14,13 @@ export default function Rooms() {
     <>
       <Seo
         title="Hotel Rooms in Omkareshwar | AC, Deluxe & Family Rooms"
-        description="Compare AC, deluxe, super deluxe and family rooms at Bhakt Niwas, Omkareshwar. Rooms from ₹1,350 a night with attached bath, parking and 24x7 check-in. Book on WhatsApp."
+        description="Compare AC, deluxe, super deluxe and family rooms at Bhakt Niwas, Omkareshwar. Attached bath, parking, 24x7 check-in. Book on WhatsApp."
         path="/room/"
         schema={[hotelSchema(), roomListSchema(), breadcrumbSchema(crumbs)]}
       />
       <PageHero
         crumbs={crumbs} eyebrow="Rooms & tariff" title="Find your perfect room in Omkareshwar"
-        text="From a single-bed AC room to a family room for large groups, every room has an attached bathroom and 24x7 check-in. Non-AC rooms start from about ₹1,350 a night."
+        text="From a single-bed AC room to a family room for large groups, every room has an attached bathroom and 24x7 check-in. Rooms start from ₹1,550 a night."
         image="/img/lake.webp"
       />
       <section className="section">

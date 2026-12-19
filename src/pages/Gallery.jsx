@@ -24,7 +24,7 @@ export default function Gallery() {
   return (
     <>
       <Seo
-        title="Photo Gallery | Rooms & Surroundings at Bhakt Niwas Omkareshwar"
+        title="Photo Gallery | Bhakt Niwas Omkareshwar"
         description="Photos of the rooms, premises and Narmada surroundings at Shri Gajanan Maharaj Sansthan Bhakt Niwas, Omkareshwar."
         path="/gallery/"
         schema={[{ '@type': 'ImageGallery', name: 'Bhakt Niwas Omkareshwar gallery', url: SITE.url + '/gallery/' }, breadcrumbSchema(crumbs)]}
@@ -48,6 +48,7 @@ export default function Gallery() {
                   <button type="button" onClick={() => setSel(i)} className="group block w-full cursor-zoom-in overflow-hidden rounded-2xl" aria-label={`Open photo: ${g.alt}`}>
                     <img src={g.src} alt={g.alt} width={g.w} height={g.h} loading="lazy" className="w-full object-cover transition-transform duration-500 group-hover:scale-110" />
                   </button>
+                  <p className="mt-2 px-1 text-sm">{g.caption}</p>
                 </motion.li>
               ))}
             </AnimatePresence>
@@ -61,7 +62,7 @@ export default function Gallery() {
             className="fixed inset-0 z-[60] grid place-items-center bg-black/90 p-4" onClick={() => setSel(null)}>
             <motion.img key={list[sel].src} initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} src={list[sel].src} alt={list[sel].alt}
               className="max-h-[85vh] max-w-full rounded-2xl object-contain" onClick={(e) => e.stopPropagation()} />
-            <p className="absolute bottom-6 text-white">{list[sel].alt}</p>
+            <p className="absolute bottom-6 max-w-xl px-4 text-center text-white">{list[sel].caption || list[sel].alt}</p>
             <button aria-label="Close" className="absolute top-5 right-6 cursor-pointer text-4xl text-white" onClick={() => setSel(null)}>×</button>
             <button aria-label="Previous photo" className="absolute left-4 cursor-pointer text-5xl text-white" onClick={(e) => { e.stopPropagation(); move(-1) }}>‹</button>
             <button aria-label="Next photo" className="absolute right-4 cursor-pointer text-5xl text-white" onClick={(e) => { e.stopPropagation(); move(1) }}>›</button>

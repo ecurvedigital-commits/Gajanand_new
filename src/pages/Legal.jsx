@@ -13,7 +13,7 @@ function Doc({ crumbs, title, seoTitle, description, path, sections }) {
           {sections.map(([h, p]) => (
             <Reveal key={h} className="mb-8"><h2 className="text-2xl text-night">{h}</h2><p className="mt-2">{p}</p></Reveal>
           ))}
-          <p className="text-sm text-slate-500">Questions? Call {SITE.phoneDisplay}. Last updated {SITE.lastmod}.</p>
+          <p className="text-sm text-slate-500">Questions? Message us on WhatsApp. Last updated {SITE.lastmod}.</p>
         </div>
       </section>
     </>
@@ -24,10 +24,10 @@ function Doc({ crumbs, title, seoTitle, description, path, sections }) {
 export function Privacy() {
   const crumbs = [{ name: 'Home', path: '/' }, { name: 'Privacy Policy', path: '/privacy-policy/' }]
   return <Doc crumbs={crumbs} title="Privacy Policy" path="/privacy-policy/"
-    seoTitle="Privacy Policy | Shri Gajanan Maharaj Sansthan Bhakt Niwas Omkareshwar"
+    seoTitle="Privacy Policy | Bhakt Niwas Omkareshwar"
     description="How Bhakt Niwas, Omkareshwar collects, uses and protects guest information for room bookings and enquiries."
     sections={[
-      ['Information we collect', 'When you enquire or book, we may receive your name, phone number, travel dates and number of guests, usually through WhatsApp or a phone call.'],
+      ['Information we collect', 'When you enquire or book, we may receive your name, phone number, travel dates and number of guests, through WhatsApp.'],
       ['How we use it', 'We use this information only to confirm availability, quote the tariff, manage your stay and reply to your questions.'],
       ['Sharing', 'We do not sell your information. It is shared only where the law requires it, or with staff who need it to serve you.'],
       ['Third-party services', 'This website uses an embedded Google Map, and enquiries open in WhatsApp. These services have their own privacy policies.'],

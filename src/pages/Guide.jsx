@@ -5,6 +5,7 @@ import CountUp from '../components/CountUp'
 import FAQ from '../components/FAQ'
 import CtaBand from '../components/CtaBand'
 import { FAQS, SITE } from '../data/site'
+import { GUIDE_SECTIONS } from '../data/pages'
 
 const crumbs = [{ name: 'Home', path: '/' }, { name: 'Omkareshwar Travel Guide', path: '/omkareshwar-travel-guide/' }]
 const STEPS = [
@@ -19,8 +20,8 @@ export default function Guide() {
   return (
     <>
       <Seo
-        title="Omkareshwar Travel Guide | How to Reach, Darshan & Where to Stay"
-        description="Plan your Omkareshwar Jyotirlinga yatra: distance from Indore, nearest railway station, how to reach the temple, parikrama and where to stay at Bhakt Niwas."
+        title="Omkareshwar Travel Guide | How to Reach & Where to Stay"
+        description="Plan your Omkareshwar yatra: route from Indore, Ujjain and Khandwa, trains, darshan, parikrama, best season and where to stay."
         path="/omkareshwar-travel-guide/"
         schema={[{ '@type': 'Article', headline: 'Omkareshwar travel guide', dateModified: SITE.lastmod, author: { '@type': 'Organization', name: SITE.name }, mainEntityOfPage: SITE.url + '/omkareshwar-travel-guide/' }, faqSchema(faqs), hotelSchema(), breadcrumbSchema(crumbs)]}
       />
@@ -41,6 +42,19 @@ export default function Guide() {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+      <section className="pb-14">
+        <div className="wrap max-w-[820px]">
+          {(SITE.distances.jyotirlinga || SITE.distances.mamleshwar) && (
+            <ul className="mb-8 grid gap-2">
+              {SITE.distances.jyotirlinga && <li>🛕 Omkareshwar Jyotirlinga temple from Bhakt Niwas: {SITE.distances.jyotirlinga}</li>}
+              {SITE.distances.mamleshwar && <li>🛕 Mamleshwar temple from Bhakt Niwas: {SITE.distances.mamleshwar}</li>}
+            </ul>
+          )}
+          {GUIDE_SECTIONS.map(([h, paras]) => (
+            <Reveal key={h} className="mb-8"><h2 className="text-2xl text-night">{h}</h2>{paras.map((t) => <p key={t.slice(0, 24)} className="mt-2">{t}</p>)}</Reveal>
+          ))}
         </div>
       </section>
       <section className="pb-20">

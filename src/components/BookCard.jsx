@@ -23,9 +23,8 @@ export default function BookCard({ room }) {
         </motion.div>
       )}
       <motion.button whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }} type="button" className="btn mt-4 w-full" onClick={() => openDrawer({ room: room.slug, step: 2 })}>Book this room</motion.button>
-      <div className="mt-3 grid grid-cols-2 gap-2 text-center text-sm font-semibold">
+      <div className="mt-3 grid grid-cols-1 gap-2 text-center text-sm font-semibold">
         <a className="rounded-full border border-slate-300 py-2" href={waLink(`Namaste, I want to book the ${room.name} at ${SITE.name}.`)} target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
-        <a className="rounded-full border border-slate-300 py-2" href={`tel:${SITE.phone}`}>📞 Call</a>
       </div>
       <p className="mt-3 text-center text-xs text-slate-500">🔒 No payment now. Final tariff confirmed on WhatsApp.</p>
     </aside>

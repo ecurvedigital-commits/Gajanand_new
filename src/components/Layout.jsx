@@ -29,7 +29,7 @@ function Header() {
     >
       <nav className="wrap flex h-[72px] items-center gap-6" aria-label="Main">
         <Link to="/" className="mr-auto flex items-center gap-3 font-display leading-tight">
-          <img src="/img/logo.webp" alt="" width="42" height="42" className="h-[42px] w-[42px] rounded-full bg-white object-cover" />
+          <img src="/img/logo.webp" alt="Shri Gajanan Maharaj Sansthan Bhakt Niwas logo" width="42" height="42" className="h-[42px] w-[42px] rounded-full bg-white object-cover" />
           <span className="text-base sm:text-lg">Gajanan Maharaj Sansthan<br /><b className="font-normal text-marigold">Bhakt Niwas</b></span>
         </Link>
 
@@ -98,14 +98,13 @@ function Footer() {
             Bhakt Niwas, {SITE.address.street},<br />
             {SITE.address.locality}, {SITE.address.region} {SITE.address.postalCode}
             <br />
-            <a className="text-marigold" href={`tel:${SITE.phone}`}>{SITE.phoneDisplay}</a><br />
-            <a className="text-marigold" href={`tel:${SITE.phone2}`}>{SITE.phone2Display}</a>
+            <a className="text-marigold" href={waLink()} target="_blank" rel="noopener noreferrer">💬 Chat on WhatsApp</a>
           </address>
         </div>
         <div>
           <h2 className="font-sans text-lg font-bold text-marigold">Quick links</h2>
           <ul className="mt-3 grid gap-1">
-            {[['/room/', 'Rooms'], ['/about-us/', 'About Us'], ['/omkareshwar-travel-guide/', 'Omkareshwar Travel Guide'], ['/gallery/', 'Gallery'], ['/contact-us/', 'Contact'], ['/privacy-policy/', 'Privacy Policy'], ['/terms-and-conditions/', 'Terms and Conditions']].map(([to, l]) => (
+            {[['/room/', 'Rooms'], ['/about-us/', 'About Us'], ['/omkareshwar-travel-guide/', 'Omkareshwar Travel Guide'], ['/gallery/', 'Gallery'], ['/hotel-near-omkareshwar-temple/', 'Hotel Near Temple'], ['/omkareshwar-yatra-plan-2-days/', '2 Day Yatra Plan'], ['/omkareshwar-jyotirlinga-darshan-timing/', 'Darshan Timing'], ['/family-stay-omkareshwar/', 'Family Stay'], ['/omkareshwar-bhakt-niwas-booking/', 'How to Book'], ['/contact-us/', 'Contact'], ['/privacy-policy/', 'Privacy Policy'], ['/terms-and-conditions/', 'Terms and Conditions']].map(([to, l]) => (
               <li key={to}><Link to={to} className="hover:text-marigold">{l}</Link></li>
             ))}
           </ul>

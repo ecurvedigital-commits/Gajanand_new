@@ -1,12 +1,14 @@
 // Generates public/sitemap.xml and public/robots.txt from the site data, before every build.
 import { writeFileSync } from 'node:fs'
 import { SITE, ROOMS } from '../src/data/site.js'
+import { TOPIC_PAGES } from '../src/data/pages.js'
 
 const pages = [
   ['/', '1.0', 'weekly'],
   ['/room/', '0.9', 'weekly'],
   ...ROOMS.map((r) => [`/room/${r.slug}/`, '0.8', 'weekly']),
   ['/omkareshwar-travel-guide/', '0.8', 'monthly'],
+  ...Object.keys(TOPIC_PAGES).map((s) => [`/${s}/`, '0.8', 'monthly']),
   ['/about-us/', '0.7', 'monthly'],
   ['/gallery/', '0.6', 'monthly'],
   ['/contact-us/', '0.7', 'monthly'],

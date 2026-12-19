@@ -28,7 +28,7 @@ export default function RoomDetail() {
     <>
       <Seo
         title={`${room.name} in Omkareshwar | ${money(room.price)} per night`}
-        description={`${room.name} at Bhakt Niwas, Omkareshwar. Sleeps ${room.sleeps.toLowerCase()}, attached bathroom, parking and 24x7 check-in. ${money(room.price)} per night. Book on WhatsApp.`}
+        description={`${room.name} at Bhakt Niwas, Omkareshwar. Sleeps ${room.sleeps.toLowerCase()}, attached bath, 24x7 check-in. ${money(room.price)} per night. Book on WhatsApp.`}
         path={path} image={room.img}
         schema={[hotelSchema(), roomSchema(room), faqSchema(faqs), breadcrumbSchema(crumbs)]}
       />

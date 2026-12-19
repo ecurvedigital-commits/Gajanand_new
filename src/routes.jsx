@@ -8,6 +8,8 @@ import Contact from './pages/Contact'
 import Guide from './pages/Guide'
 import { Privacy, Terms } from './pages/Legal'
 import NotFound from './pages/NotFound'
+import Topic from './pages/Topic'
+import { TOPIC_PAGES } from './data/pages'
 import { ROOMS } from './data/site'
 
 export const routes = [
@@ -28,6 +30,7 @@ export const routes = [
       { path: 'contact-us', element: <Contact /> },
       { path: 'privacy-policy', element: <Privacy /> },
       { path: 'terms-and-conditions', element: <Terms /> },
+      ...Object.keys(TOPIC_PAGES).map((slug) => ({ path: slug, element: <Topic slug={slug} /> })),
       { path: '*', element: <NotFound /> },
     ],
   },

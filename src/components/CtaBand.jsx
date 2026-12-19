@@ -16,7 +16,6 @@ export default function CtaBand({ title = 'Ready for your Omkareshwar darshan?',
         <Reveal delay={0.2} className="mt-8 flex flex-wrap justify-center gap-4">
           <Magnetic><motion.button whileTap={{ scale: 0.96 }} type="button" onClick={() => openDrawer()} className="btn shimmer !bg-white !text-kumkum !animate-none !shadow-2xl">Book your stay</motion.button></Magnetic>
           <a href={waLink()} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">💬 WhatsApp us</a>
-          <a href={`tel:${SITE.phone}`} className="btn btn-ghost">📞 {SITE.phoneDisplay}</a>
         </Reveal>
         <Reveal delay={0.3} as="p" className="mt-6 text-sm text-white/80">🔒 No payment on the website · 24x7 check-in · Final tariff confirmed before you pay</Reveal>
       </div>
