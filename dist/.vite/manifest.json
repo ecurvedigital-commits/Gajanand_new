@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/app-PkFKAqGA.js",
+    "file": "assets/app-yfkWzGWL.js",
     "name": "app",
     "src": "index.html",
     "isEntry": true,
@@ -8,7 +8,7 @@
       "node_modules/react-dom/client.js"
     ],
     "css": [
-      "assets/app-DFp3CgAq.css"
+      "assets/app-gdJDvsoS.css"
     ],
     "assets": [
       "assets/rozha-one-devanagari-400-normal-Dv-vTJ5b.woff2",
@@ -164,7 +164,7 @@
     "src": "node_modules/@fontsource/rozha-one/files/rozha-one-latin-ext-400-normal.woff2"
   },
   "node_modules/react-dom/client.js": {
-    "file": "assets/client-CFt9mMHi.js",
+    "file": "assets/client-BoU_ls2C.js",
     "name": "client",
     "src": "node_modules/react-dom/client.js",
     "isDynamicEntry": true,

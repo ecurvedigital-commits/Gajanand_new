@@ -32,8 +32,8 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Hotel in Omkareshwar | Shri Gajanan Maharaj Sansthan Bhakt Niwas"
-        description="Clean, affordable AC and non-AC rooms at Shri Gajanan Maharaj Sansthan Bhakt Niwas, Mamleshwar Rd, Omkareshwar 450554. Family rooms, 24x7 check-in, parking. Book on WhatsApp."
+        title="Hotel in Omkareshwar near Temple | Bhakt Niwas AC Rooms"
+        description="Clean & affordable AC and Deluxe rooms near Omkareshwar Jyotirlinga Temple. Family-friendly Bhakt Niwas stay. Call or WhatsApp to book today."
         path="/"
         schema={[hotelSchema(), websiteSchema(), faqSchema(FAQS)]}
       />
@@ -44,7 +44,7 @@ export default function Home() {
 
       <section id="rooms" className="section">
         <div className="wrap">
-          <Reveal as="h2" className="h2">Our rooms at Omkareshwar</Reveal>
+          <Reveal as="h2" className="h2">Our Rooms</Reveal>
           <Reveal as="p" className="sub">Prices are per room per night. We confirm the final tariff on WhatsApp before you pay anything.</Reveal>
           <RoomCarousel />
           <Reveal className="mt-10 text-center"><Link to="/room/" className="btn btn-ghost-dark">Compare all rooms</Link></Reveal>
@@ -55,7 +55,7 @@ export default function Home() {
 
       <section id="why" className="section !pt-2">
         <div className="wrap">
-          <Reveal as="h2" className="h2">Made for a pilgrim's day</Reveal>
+          <Reveal as="h2" className="h2">Why Stay With Us</Reveal>
           <Reveal as="p" className="sub">Simple comforts, so your energy goes into darshan.</Reveal>
           <div className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-5">
             {FACILITIES.map((f, i) => (
@@ -103,7 +103,7 @@ export default function Home() {
       <section id="darshan" className="section overflow-hidden bg-linear-to-br from-river to-night text-white">
         <span aria-hidden="true" className="absolute -right-20 -bottom-24 animate-spin-slow font-display text-[22rem] leading-none text-white/5">ॐ</span>
         <div className="wrap relative">
-          <Reveal as="h2" className="h2 !text-white">Plan your Omkareshwar darshan</Reveal>
+          <Reveal as="h2" className="h2 !text-white">Distance from Omkareshwar Temple</Reveal>
           <Reveal as="p" className="sub">The Jyotirlinga stands on Mandhata island in the Narmada. Reach it by footbridge or boat, and visit Mamleshwar on the south bank.</Reveal>
           <ul className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-5">
             {[[80, 'From Indore by road, about 2 to 3 hours.'], [12, 'From Omkareshwar Road station, Mortakka. Check current trains.'], [7, 'Approximate length of the parikrama around the island.']].map(([n, t], i) => (
@@ -119,7 +119,7 @@ export default function Home() {
 
       <section id="faq" className="section">
         <div className="wrap max-w-[820px]">
-          <Reveal as="h2" className="h2 mb-8">Questions pilgrims ask</Reveal>
+          <Reveal as="h2" className="h2 mb-8">FAQs</Reveal>
           <FAQ items={FAQS} />
         </div>
       </section>
@@ -129,7 +129,7 @@ export default function Home() {
       <section id="contact" className="section bg-white">
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.2fr]">
           <div>
-            <Reveal as="h2" className="h2">Find us</Reveal>
+            <Reveal as="h2" className="h2">Contact &amp; Location</Reveal>
             <Reveal as="address" className="mt-4 not-italic"><b>Bhakt Niwas</b><br />{SITE.address.street},<br />{SITE.address.locality}, {SITE.address.region} {SITE.address.postalCode}</Reveal>
             <Reveal as="p" className="mt-3">📞 <a href={`tel:${SITE.phone}`}><b>{SITE.phoneDisplay}</b></a><br />📞 <a href={`tel:${SITE.phone2}`}><b>{SITE.phone2Display}</b></a></Reveal>
             <Reveal className="mt-5"><a className="btn" href={waLink()} target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></Reveal>
