@@ -1,0 +1,175 @@
+{
+  "index.html": {
+    "file": "assets/app-PkFKAqGA.js",
+    "name": "app",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "node_modules/react-dom/client.js"
+    ],
+    "css": [
+      "assets/app-DFp3CgAq.css"
+    ],
+    "assets": [
+      "assets/rozha-one-devanagari-400-normal-Dv-vTJ5b.woff2",
+      "assets/rozha-one-devanagari-400-normal-BcMZXSIE.woff",
+      "assets/rozha-one-latin-ext-400-normal-BnVbumnU.woff2",
+      "assets/rozha-one-latin-ext-400-normal-D8M5SLhs.woff",
+      "assets/rozha-one-latin-400-normal-Dg3_0_Ac.woff2",
+      "assets/rozha-one-latin-400-normal-nilb3mDA.woff",
+      "assets/mukta-devanagari-300-normal-BCLW5UwF.woff2",
+      "assets/mukta-devanagari-300-normal-GCNs_FHk.woff",
+      "assets/mukta-latin-ext-300-normal-B33ms3Gi.woff2",
+      "assets/mukta-latin-ext-300-normal-BpSBozGC.woff",
+      "assets/mukta-latin-300-normal-P_5NAMBS.woff2",
+      "assets/mukta-latin-300-normal-DutWFcmC.woff",
+      "assets/mukta-devanagari-400-normal-DFIcfn-0.woff2",
+      "assets/mukta-devanagari-400-normal-GTtcXJDg.woff",
+      "assets/mukta-latin-ext-400-normal-CoeaTj-I.woff2",
+      "assets/mukta-latin-ext-400-normal-DBvoNXLH.woff",
+      "assets/mukta-latin-400-normal-DXND9OdD.woff2",
+      "assets/mukta-latin-400-normal-DWf8bB-R.woff",
+      "assets/mukta-devanagari-600-normal-ZwIvxXFD.woff2",
+      "assets/mukta-devanagari-600-normal-BiAhF3pR.woff",
+      "assets/mukta-latin-ext-600-normal-Ct5yuVjv.woff2",
+      "assets/mukta-latin-ext-600-normal-Ct69NIxf.woff",
+      "assets/mukta-latin-600-normal-5TtPlXMC.woff2",
+      "assets/mukta-latin-600-normal-DDl5VSnm.woff",
+      "assets/mukta-devanagari-700-normal-D240QxyY.woff2",
+      "assets/mukta-devanagari-700-normal-CWkH65WJ.woff",
+      "assets/mukta-latin-ext-700-normal-Cf5rBHCJ.woff2",
+      "assets/mukta-latin-ext-700-normal-CAeWTKjH.woff",
+      "assets/mukta-latin-700-normal-CI4CvK0O.woff2",
+      "assets/mukta-latin-700-normal-B651Istf.woff"
+    ]
+  },
+  "node_modules/@fontsource/mukta/files/mukta-devanagari-300-normal.woff": {
+    "file": "assets/mukta-devanagari-300-normal-GCNs_FHk.woff",
+    "src": "node_modules/@fontsource/mukta/files/mukta-devanagari-300-normal.woff"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-devanagari-300-normal.woff2": {
+    "file": "assets/mukta-devanagari-300-normal-BCLW5UwF.woff2",
+    "src": "node_modules/@fontsource/mukta/files/mukta-devanagari-300-normal.woff2"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-devanagari-400-normal.woff": {
+    "file": "assets/mukta-devanagari-400-normal-GTtcXJDg.woff",
+    "src": "node_modules/@fontsource/mukta/files/mukta-devanagari-400-normal.woff"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-devanagari-400-normal.woff2": {
+    "file": "assets/mukta-devanagari-400-normal-DFIcfn-0.woff2",
+    "src": "node_modules/@fontsource/mukta/files/mukta-devanagari-400-normal.woff2"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-devanagari-600-normal.woff": {
+    "file": "assets/mukta-devanagari-600-normal-BiAhF3pR.woff",
+    "src": "node_modules/@fontsource/mukta/files/mukta-devanagari-600-normal.woff"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-devanagari-600-normal.woff2": {
+    "file": "assets/mukta-devanagari-600-normal-ZwIvxXFD.woff2",
+    "src": "node_modules/@fontsource/mukta/files/mukta-devanagari-600-normal.woff2"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-devanagari-700-normal.woff": {
+    "file": "assets/mukta-devanagari-700-normal-CWkH65WJ.woff",
+    "src": "node_modules/@fontsource/mukta/files/mukta-devanagari-700-normal.woff"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-devanagari-700-normal.woff2": {
+    "file": "assets/mukta-devanagari-700-normal-D240QxyY.woff2",
+    "src": "node_modules/@fontsource/mukta/files/mukta-devanagari-700-normal.woff2"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-300-normal.woff": {
+    "file": "assets/mukta-latin-300-normal-DutWFcmC.woff",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-300-normal.woff"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-300-normal.woff2": {
+    "file": "assets/mukta-latin-300-normal-P_5NAMBS.woff2",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-300-normal.woff2"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-400-normal.woff": {
+    "file": "assets/mukta-latin-400-normal-DWf8bB-R.woff",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-400-normal.woff"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-400-normal.woff2": {
+    "file": "assets/mukta-latin-400-normal-DXND9OdD.woff2",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-400-normal.woff2"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-600-normal.woff": {
+    "file": "assets/mukta-latin-600-normal-DDl5VSnm.woff",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-600-normal.woff"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-600-normal.woff2": {
+    "file": "assets/mukta-latin-600-normal-5TtPlXMC.woff2",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-600-normal.woff2"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-700-normal.woff": {
+    "file": "assets/mukta-latin-700-normal-B651Istf.woff",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-700-normal.woff"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-700-normal.woff2": {
+    "file": "assets/mukta-latin-700-normal-CI4CvK0O.woff2",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-700-normal.woff2"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-ext-300-normal.woff": {
+    "file": "assets/mukta-latin-ext-300-normal-BpSBozGC.woff",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-ext-300-normal.woff"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-ext-300-normal.woff2": {
+    "file": "assets/mukta-latin-ext-300-normal-B33ms3Gi.woff2",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-ext-300-normal.woff2"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-ext-400-normal.woff": {
+    "file": "assets/mukta-latin-ext-400-normal-DBvoNXLH.woff",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-ext-400-normal.woff"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-ext-400-normal.woff2": {
+    "file": "assets/mukta-latin-ext-400-normal-CoeaTj-I.woff2",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-ext-400-normal.woff2"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-ext-600-normal.woff": {
+    "file": "assets/mukta-latin-ext-600-normal-Ct69NIxf.woff",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-ext-600-normal.woff"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-ext-600-normal.woff2": {
+    "file": "assets/mukta-latin-ext-600-normal-Ct5yuVjv.woff2",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-ext-600-normal.woff2"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-ext-700-normal.woff": {
+    "file": "assets/mukta-latin-ext-700-normal-CAeWTKjH.woff",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-ext-700-normal.woff"
+  },
+  "node_modules/@fontsource/mukta/files/mukta-latin-ext-700-normal.woff2": {
+    "file": "assets/mukta-latin-ext-700-normal-Cf5rBHCJ.woff2",
+    "src": "node_modules/@fontsource/mukta/files/mukta-latin-ext-700-normal.woff2"
+  },
+  "node_modules/@fontsource/rozha-one/files/rozha-one-devanagari-400-normal.woff": {
+    "file": "assets/rozha-one-devanagari-400-normal-BcMZXSIE.woff",
+    "src": "node_modules/@fontsource/rozha-one/files/rozha-one-devanagari-400-normal.woff"
+  },
+  "node_modules/@fontsource/rozha-one/files/rozha-one-devanagari-400-normal.woff2": {
+    "file": "assets/rozha-one-devanagari-400-normal-Dv-vTJ5b.woff2",
+    "src": "node_modules/@fontsource/rozha-one/files/rozha-one-devanagari-400-normal.woff2"
+  },
+  "node_modules/@fontsource/rozha-one/files/rozha-one-latin-400-normal.woff": {
+    "file": "assets/rozha-one-latin-400-normal-nilb3mDA.woff",
+    "src": "node_modules/@fontsource/rozha-one/files/rozha-one-latin-400-normal.woff"
+  },
+  "node_modules/@fontsource/rozha-one/files/rozha-one-latin-400-normal.woff2": {
+    "file": "assets/rozha-one-latin-400-normal-Dg3_0_Ac.woff2",
+    "src": "node_modules/@fontsource/rozha-one/files/rozha-one-latin-400-normal.woff2"
+  },
+  "node_modules/@fontsource/rozha-one/files/rozha-one-latin-ext-400-normal.woff": {
+    "file": "assets/rozha-one-latin-ext-400-normal-D8M5SLhs.woff",
+    "src": "node_modules/@fontsource/rozha-one/files/rozha-one-latin-ext-400-normal.woff"
+  },
+  "node_modules/@fontsource/rozha-one/files/rozha-one-latin-ext-400-normal.woff2": {
+    "file": "assets/rozha-one-latin-ext-400-normal-BnVbumnU.woff2",
+    "src": "node_modules/@fontsource/rozha-one/files/rozha-one-latin-ext-400-normal.woff2"
+  },
+  "node_modules/react-dom/client.js": {
+    "file": "assets/client-CFt9mMHi.js",
+    "name": "client",
+    "src": "node_modules/react-dom/client.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  }
+}

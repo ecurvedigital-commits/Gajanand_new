@@ -1,0 +1,128 @@
+@import 'tailwindcss';
+@import '@fontsource/rozha-one/400.css';
+@import '@fontsource/mukta/300.css';
+@import '@fontsource/mukta/400.css';
+@import '@fontsource/mukta/600.css';
+@import '@fontsource/mukta/700.css';
+
+@theme {
+  --color-night: #10243a;
+  --color-night-deep: #0b1a2b;
+  --color-river: #14586b;
+  --color-saffron: #f28c1b;
+  --color-marigold: #ffc247;
+  --color-kumkum: #b8321f;
+  --color-cream: #fff8ec;
+  --color-ink: #24303a;
+
+  --font-display: 'Rozha One', Georgia, serif;
+  --font-sans: 'Mukta', system-ui, sans-serif;
+
+  --animate-shine: shine 3s linear infinite;
+  --animate-flow: flow 36s linear infinite;
+  --animate-ring: ring 2s infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-spin-slow: spin 40s linear infinite;
+
+  @keyframes shine {
+    to { background-position: 220%; }
+  }
+  @keyframes flow {
+    to { transform: translateX(-50%); }
+  }
+  @keyframes ring {
+    0% { box-shadow: 0 0 0 0 #1fa85599; }
+    100% { box-shadow: 0 0 0 20px #1fa85500; }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+  }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background: var(--color-cream);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.15; }
+  img { display: block; max-width: 100%; }
+  :focus-visible { outline: 3px solid #8fd3d1; outline-offset: 3px; }
+}
+
+@layer components {
+  .wrap { width: min(1140px, 92%); margin-inline: auto; }
+  .section { padding-block: 5.5rem; position: relative; }
+  .h2 { font-size: clamp(2rem, 5vw, 3rem); color: var(--color-night); }
+  .sub { max-width: 58ch; margin: 0.6rem 0 2.2rem; font-size: 1.1rem; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+    border: 0; cursor: pointer; font: 700 1rem var(--font-sans);
+    padding: .8rem 1.75rem; border-radius: 999px; color: var(--color-night);
+    background: linear-gradient(110deg, var(--color-saffron), var(--color-marigold), var(--color-saffron));
+    background-size: 220%; animation: var(--animate-shine);
+    box-shadow: 0 10px 25px #f28c1b55;
+  }
+  .btn-ghost {
+    background: none; animation: none; color: #fff; border: 1.5px solid #ffffff99; box-shadow: none;
+  }
+  .btn-ghost-dark { background: none; animation: none; color: var(--color-night); border: 1.5px solid var(--color-night); box-shadow: none; }
+
+  .field { display: grid; gap: .3rem; font-size: .85rem; }
+  .field input, .field select, .field textarea {
+    font: 400 1rem var(--font-sans); padding: .75rem; border-radius: .7rem; border: 0;
+    background: var(--color-cream); color: var(--color-ink); width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important; transition: none !important; scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- Premium motion + texture ---------- */
+@keyframes kenburns {
+  from { transform: scale(1.02) translate3d(0, 0, 0); }
+  to { transform: scale(1.16) translate3d(var(--kx, -1.5%), var(--ky, -1%), 0); }
+}
+@keyframes progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes ember {
+  0% { transform: translate3d(0, 0, 0) scale(0.5); opacity: 0; }
+  15% { opacity: 0.9; }
+  100% { transform: translate3d(var(--dx, 30px), -105vh, 0) scale(1); opacity: 0; }
+}
+@keyframes flow-rev { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+@keyframes sheen { from { transform: translateX(-120%) skewX(-20deg); } to { transform: translateX(260%) skewX(-20deg); } }
+@keyframes underline-grow { from { width: 0; } to { width: 72px; } }
+
+@layer utilities {
+  .kenburns { animation: kenburns 9s ease-out forwards; will-change: transform; }
+  .progress-bar { transform-origin: left; animation: progress var(--dur, 6.5s) linear forwards; }
+  .ember { animation: ember var(--t, 9s) linear infinite; animation-delay: var(--d, 0s); }
+  .marquee { animation: flow 70s linear infinite; }
+  .marquee-rev { animation: flow-rev 80s linear infinite; }
+  .marquee:hover, .marquee-rev:hover { animation-play-state: paused; }
+  .fade-edges { mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+  .grain::after {
+    content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0.16; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  .gold-text { background: linear-gradient(100deg, #ffc247, #fff0c2 45%, #f28c1b); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .shimmer { position: relative; overflow: hidden; }
+  .shimmer::before { content: ''; position: absolute; inset: 0; width: 40%; background: linear-gradient(90deg, transparent, #fff8, transparent); animation: sheen 3.4s ease-in-out infinite; }
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+}
+
+/* Gold ornament that draws itself under every section title as it scrolls into view. */
+.h2::after { content: ''; display: block; height: 3px; width: 72px; margin-top: 14px; border-radius: 3px; background: linear-gradient(90deg, #f28c1b, #ffc247); }
+@supports (animation-timeline: view()) {
+  .h2::after { width: 0; animation: underline-grow linear both; animation-timeline: view(); animation-range: entry 20% cover 32%; }
+}
+.h2.text-center::after { margin-inline: auto; }
