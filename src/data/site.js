@@ -226,7 +226,7 @@ export const TRUST = [
   { icon: '🔒', title: 'Pay only after confirmation', text: 'No online payment on this site. We confirm first.' },
   { icon: '🕐', title: '24x7 check-in', text: 'Late train or early bus, we are open.' },
   { icon: '🙏', title: 'Run by the Sansthan', text: 'Direct booking, no middlemen or hidden fees.' },
-  { icon: '💬', title: 'Book on WhatsApp', text: 'Send your plan in one tap and get a reply there.' },
+  { icon: 'wa', title: 'Book on WhatsApp', text: 'Send your plan in one tap and get a reply there.' },
 ]
 
 export const YATRA = [

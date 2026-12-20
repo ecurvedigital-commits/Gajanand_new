@@ -13,6 +13,7 @@ import YatraTimeline from '../components/YatraTimeline'
 import CtaBand from '../components/CtaBand'
 import { useBooking } from '../context/Booking'
 import { FACILITIES, FAQS, SITE, waLink } from '../data/site'
+import WhatsAppIcon from '../components/WhatsAppIcon'
 
 const STRIP = ['Har Har Mahadev', 'Narmade Har', 'Omkareshwar Jyotirlinga', 'Mamleshwar Darshan', 'Jai Gajanan Maharaj', 'Narmada Parikrama']
 function Strip() {
@@ -137,8 +138,8 @@ export default function Home() {
           <div>
             <Reveal as="h2" className="h2">Contact &amp; Location</Reveal>
             <Reveal as="address" className="mt-4 not-italic"><b>Bhakt Niwas</b><br />{SITE.address.street},<br />{SITE.address.locality}, {SITE.address.region} {SITE.address.postalCode}</Reveal>
-            <Reveal as="p" className="mt-3">💬 Book and enquire on WhatsApp only</Reveal>
-            <Reveal className="mt-5"><a className="btn" href={waLink()} target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></Reveal>
+            <Reveal as="p" className="mt-3 flex items-center gap-2"><WhatsAppIcon online className="text-[#1fa855]" /> Book and enquire on WhatsApp · Online now</Reveal>
+            <Reveal className="mt-5"><a className="btn" href={waLink()} target="_blank" rel="noopener noreferrer"><WhatsAppIcon className="mr-2" /> Chat on WhatsApp</a></Reveal>
           </div>
           <Reveal x={40} y={0}>
             <iframe title="Map of Bhakt Niwas, Omkareshwar" loading="lazy" referrerPolicy="no-referrer-when-downgrade" src={SITE.mapEmbed} className="h-[340px] w-full rounded-3xl border-0" />

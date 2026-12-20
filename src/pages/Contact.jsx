@@ -3,6 +3,7 @@ import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
 import CtaBand from '../components/CtaBand'
 import { SITE, waLink } from '../data/site'
+import WhatsAppIcon from '../components/WhatsAppIcon'
 
 const crumbs = [{ name: 'Home', path: '/' }, { name: 'Contact Us', path: '/contact-us/' }]
 
@@ -21,7 +22,7 @@ export default function Contact() {
           <div className="grid content-start gap-5">
             {[
               ['📍', 'Address', <address key="a" className="not-italic">Bhakt Niwas, {SITE.address.street},<br />{SITE.address.locality}, {SITE.address.region} {SITE.address.postalCode}</address>],
-              ['💬', 'WhatsApp', <a key="w" href={waLink()} target="_blank" rel="noopener noreferrer" className="font-bold text-kumkum underline">Chat with us now</a>],
+              [<WhatsAppIcon key="wi" online size={30} className="text-[#1fa855]" />, 'WhatsApp (Online)', <a key="w" href={waLink()} target="_blank" rel="noopener noreferrer" className="font-bold text-kumkum underline">Chat with us now</a>],
               ['🕐', 'Hours', 'Open 24x7, check-in and check-out at any time.'],
             ].map(([ic, t, body], i) => (
               <Reveal key={t} delay={i * 0.08} className="flex gap-4 rounded-2xl bg-white p-5 shadow-sm">

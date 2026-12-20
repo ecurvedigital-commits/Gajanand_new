@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { useBooking, iso, addDays } from '../context/Booking'
 import { SITE, money, waLink } from '../data/site'
+import WhatsAppIcon from './WhatsAppIcon'
 
 /** Sticky price + dates card on room pages. Stays on screen while the visitor reads. */
 export default function BookCard({ room }) {
@@ -24,7 +25,7 @@ export default function BookCard({ room }) {
       )}
       <motion.button whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }} type="button" className="btn mt-4 w-full" onClick={() => openDrawer({ room: room.slug, step: 2 })}>Book this room</motion.button>
       <div className="mt-3 grid grid-cols-1 gap-2 text-center text-sm font-semibold">
-        <a className="rounded-full border border-slate-300 py-2" href={waLink(`Namaste, I want to book the ${room.name} at ${SITE.name}.`)} target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
+        <a className="inline-flex items-center justify-center rounded-full border border-slate-300 py-2" href={waLink(`Namaste, I want to book the ${room.name} at ${SITE.name}.`)} target="_blank" rel="noopener noreferrer"><WhatsAppIcon online className="mr-1.5 text-[#1fa855]" /> WhatsApp · Online</a>
       </div>
       <p className="mt-3 text-center text-xs text-slate-500">🔒 No payment now. Final tariff confirmed on WhatsApp.</p>
     </aside>

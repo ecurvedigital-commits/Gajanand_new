@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useBooking, iso, addDays, prettyDate } from '../context/Booking'
 import { ROOMS, SITE, money, waLink } from '../data/site'
+import WhatsAppIcon from './WhatsAppIcon'
 
 const STEPS = ['Dates & guests', 'Choose room', 'Confirm']
 
@@ -122,7 +123,7 @@ function StepConfirm({ onSent }) {
         <input type="tel" autoComplete="tel" inputMode="tel" value={b.phone} onChange={(e) => update({ phone: e.target.value })} className="rounded-xl border border-slate-200 bg-white px-3 py-3 text-base font-normal" />
       </label>
       {err && <p className="text-kumkum" role="alert">{err}</p>}
-      <motion.button whileTap={{ scale: 0.97 }} className="btn !bg-[#1fa855] !text-white !shadow-[0_10px_25px_#1fa85566] !animate-none">💬 Confirm on WhatsApp</motion.button>
+      <motion.button whileTap={{ scale: 0.97 }} className="btn !bg-[#1fa855] !text-white !shadow-[0_10px_25px_#1fa85566] !animate-none"><WhatsAppIcon online size={22} className="mr-2" /> Confirm on WhatsApp</motion.button>
       <p className="text-center text-xs text-slate-500">🔒 Nothing is charged here. We confirm availability and the final tariff on WhatsApp before you pay.</p>
     </form>
   )

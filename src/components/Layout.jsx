@@ -6,6 +6,7 @@ import { BookingProvider, useBooking } from '../context/Booking'
 import BookingDrawer from './BookingDrawer'
 import MobileBar from './MobileBar'
 import HelpNudge from './HelpNudge'
+import WhatsAppIcon from './WhatsAppIcon'
 
 function Header() {
   const [solid, setSolid] = useState(false)
@@ -49,6 +50,7 @@ function Header() {
             </li>
           ))}
         </ul>
+        <a href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" className="hidden items-center gap-2 rounded-full bg-[#1fa855] px-4 py-2 text-sm font-bold text-white hover:brightness-110 md:inline-flex"><WhatsAppIcon online size={18} /> WhatsApp</a>
         <button type="button" onClick={() => openDrawer()} className="btn hidden !px-5 !py-2 sm:inline-flex">Book a room</button>
 
         <button
@@ -98,7 +100,7 @@ function Footer() {
             Bhakt Niwas, {SITE.address.street},<br />
             {SITE.address.locality}, {SITE.address.region} {SITE.address.postalCode}
             <br />
-            <a className="text-marigold" href={waLink()} target="_blank" rel="noopener noreferrer">💬 Chat on WhatsApp</a>
+            <a className="text-marigold" href={waLink()} target="_blank" rel="noopener noreferrer"><WhatsAppIcon online className="mr-1.5" /> Chat on WhatsApp · Online now</a>
           </address>
         </div>
         <div>
@@ -125,7 +127,7 @@ function WhatsAppFloat() {
       whileHover={{ scale: 1.06 }}
       className="fixed right-5 bottom-5 z-40 hidden animate-ring items-center gap-2 rounded-full bg-[#1fa855] px-5 py-3.5 font-bold text-white shadow-xl sm:flex"
     >
-      <span aria-hidden="true">💬</span> Book on WhatsApp
+      <WhatsAppIcon online size={24} /> <span className="leading-tight">Book on WhatsApp<small className="block text-[11px] font-normal opacity-90">Online · Reply in minutes</small></span>
     </motion.a>
   )
 }

@@ -3,6 +3,7 @@ import Reveal from './Reveal'
 import Magnetic from './Magnetic'
 import { useBooking } from '../context/Booking'
 import { SITE, waLink } from '../data/site'
+import WhatsAppIcon from './WhatsAppIcon'
 
 /** Closing call-to-action, reused at the bottom of pages. */
 export default function CtaBand({ title = 'Ready for your Omkareshwar darshan?', text = 'Pick your dates, choose a room and send the details on WhatsApp. It takes about two minutes.' }) {
@@ -15,7 +16,7 @@ export default function CtaBand({ title = 'Ready for your Omkareshwar darshan?',
         <Reveal as="p" delay={0.1} className="mx-auto mt-4 max-w-xl text-lg text-white/90">{text}</Reveal>
         <Reveal delay={0.2} className="mt-8 flex flex-wrap justify-center gap-4">
           <Magnetic><motion.button whileTap={{ scale: 0.96 }} type="button" onClick={() => openDrawer()} className="btn shimmer !bg-white !text-kumkum !animate-none !shadow-2xl">Book your stay</motion.button></Magnetic>
-          <a href={waLink()} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">💬 WhatsApp us</a>
+          <a href={waLink()} target="_blank" rel="noopener noreferrer" className="btn btn-ghost"><WhatsAppIcon online className="mr-2" /> WhatsApp us</a>
         </Reveal>
         <Reveal delay={0.3} as="p" className="mt-6 text-sm text-white/80">🔒 No payment on the website · 24x7 check-in · Final tariff confirmed before you pay</Reveal>
       </div>

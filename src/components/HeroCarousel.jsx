@@ -6,6 +6,7 @@ import Magnetic from './Magnetic'
 import Embers from './Embers'
 import { useBooking } from '../context/Booking'
 import { SLIDES, slideSet, slideSrc, waLink } from '../data/site'
+import WhatsAppIcon from './WhatsAppIcon'
 
 const DUR = 6.5 // seconds per slide
 const container = { hidden: {}, show: { transition: { staggerChildren: 0.12, delayChildren: 0.25 } } }
@@ -94,7 +95,7 @@ export default function HeroCarousel() {
           </motion.p>
           <motion.div variants={item} className="mt-7 flex flex-wrap items-center gap-4">
             <Magnetic><button type="button" onClick={() => openDrawer()} className="btn shimmer">Book your stay</button></Magnetic>
-            <a href={waLink()} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">💬 WhatsApp us</a>
+            <a href={waLink()} target="_blank" rel="noopener noreferrer" className="btn btn-ghost"><WhatsAppIcon online className="mr-2" /> WhatsApp us · Online</a>
             <span className="hidden text-sm text-marigold sm:inline">Rooms from <b className="font-display text-xl">₹1,550</b> / night</span>
           </motion.div>
           <motion.div variants={item} className="mt-8"><HeroSearch /></motion.div>
