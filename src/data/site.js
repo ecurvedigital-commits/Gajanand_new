@@ -7,7 +7,8 @@ export const SITE = {
   short: 'Bhakt Niwas Omkareshwar',
   // Primary keyword / brand used in titles and schema.
   brand: 'Shri Gajanan Maharaj Sansthan Omkareshwar',
-  keywords: 'Shri Gajanan Maharaj Sansthan Omkareshwar, Gajanan Maharaj Sansthan Omkareshwar, Shri Gajanan Maharaj Sansthan Bhakt Niwas, Bhakt Niwas Omkareshwar, hotel in Omkareshwar, Omkareshwar Jyotirlinga stay',
+  keywords:
+    'Shri Gajanan Maharaj Sansthan Omkareshwar, Gajanan Maharaj Sansthan Omkareshwar, Shri Gajanan Maharaj Sansthan Bhakt Niwas, Gajanan Maharaj Sansthan Bhakt Niwas Omkareshwar, Shri Gajanan Maharaj Sansthan Omkareshwar booking, Shri Gajanan Maharaj Sansthan Omkareshwar contact number, Shri Gajanan Maharaj Sansthan Omkareshwar room booking, Bhakt Niwas Omkareshwar, Bhakt Niwas Omkareshwar online booking, hotel in Omkareshwar, rooms in Omkareshwar, AC rooms in Omkareshwar, budget hotel in Omkareshwar, dharamshala in Omkareshwar, Omkareshwar Jyotirlinga stay, hotel near Omkareshwar temple, stay near Omkareshwar Jyotirlinga, Omkareshwar pilgrim stay, Omkareshwar Madhya Pradesh, Mamleshwar Road Omkareshwar',
   phone: '+917374012691',
   phoneDisplay: '+91 73740 12691',
   whatsapp: '917374012691',

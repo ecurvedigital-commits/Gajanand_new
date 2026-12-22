@@ -4,7 +4,7 @@ import { SITE, ROOMS, FACILITIES } from '../data/site'
 const abs = (p) => (p.startsWith('http') ? p : SITE.url + p)
 
 /** Per-page <head>: title, description, canonical, Open Graph, Twitter and JSON-LD. */
-export default function Seo({ title, description, path = '/', image, schema = [], noindex = false }) {
+export default function Seo({ title, description, path = '/', image, schema = [], noindex = false, keywords }) {
   const url = abs(path)
   const img = abs(image || SITE.ogImage)
   const graph = schema.filter(Boolean)
@@ -17,8 +17,25 @@ export default function Seo({ title, description, path = '/', image, schema = []
         content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'}
       />
       <link rel="canonical" href={url} />
-      <meta name="keywords" content={SITE.keywords} />
+      <meta name="keywords" content={keywords ? `${keywords}, ${SITE.keywords}` : SITE.keywords} />
       <meta name="author" content={SITE.brand} />
+      <meta name="publisher" content={SITE.brand} />
+      <meta name="copyright" content={SITE.brand} />
+      <meta name="application-name" content={SITE.brand} />
+      <meta name="apple-mobile-web-app-title" content={SITE.short} />
+      <meta name="language" content="English" />
+      <meta http-equiv="content-language" content="en-IN" />
+      <meta name="rating" content="general" />
+      <meta name="distribution" content="global" />
+      <meta name="revisit-after" content="7 days" />
+      <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
+      <meta name="bingbot" content="index, follow" />
+      <meta name="format-detection" content="telephone=yes" />
+      <meta name="theme-color" content="#10243a" />
+      <meta name="geo.region" content="IN-MP" />
+      <meta name="geo.placename" content="Omkareshwar, Madhya Pradesh" />
+      <meta name="geo.position" content={`${SITE.geo.lat};${SITE.geo.lng}`} />
+      <meta name="ICBM" content={`${SITE.geo.lat}, ${SITE.geo.lng}`} />
       <link rel="alternate" hreflang="en-IN" href={url} />
       <link rel="alternate" hreflang="x-default" href={url} />
 
@@ -30,6 +47,7 @@ export default function Seo({ title, description, path = '/', image, schema = []
       <meta property="og:url" content={url} />
       <meta property="og:image" content={img} />
       <meta property="og:image:alt" content={title} />
+      <meta property="og:updated_time" content={SITE.lastmod} />
       {!image && <meta property="og:image:width" content="1200" />}
       {!image && <meta property="og:image:height" content="630" />}
 

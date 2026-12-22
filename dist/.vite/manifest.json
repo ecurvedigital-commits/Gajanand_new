@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/app-BHUMvMoJ.js",
+    "file": "assets/app-BC6EVJSS.js",
     "name": "app",
     "src": "index.html",
     "isEntry": true,
@@ -164,7 +164,7 @@
     "src": "node_modules/@fontsource/rozha-one/files/rozha-one-latin-ext-400-normal.woff2"
   },
   "node_modules/react-dom/client.js": {
-    "file": "assets/client-1msa-KsQ.js",
+    "file": "assets/client-C9_-Z2eU.js",
     "name": "client",
     "src": "node_modules/react-dom/client.js",
     "isDynamicEntry": true,
