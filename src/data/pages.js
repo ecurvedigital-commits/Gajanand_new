@@ -40,7 +40,7 @@ export const GUIDE_SECTIONS = [
 
 export const TOPIC_PAGES = {
   'hotel-near-omkareshwar-temple': {
-    title: 'Hotel Near Omkareshwar Temple | Bhakt Niwas',
+    title: 'Hotel Near Omkareshwar Temple | Shri Gajanan Maharaj Sansthan',
     description: 'Looking for a hotel near Omkareshwar temple? Bhakt Niwas offers clean AC and non-AC rooms, 24x7 check-in and parking. Book on WhatsApp.',
     h1: 'Hotel near Omkareshwar Temple: Bhakt Niwas',
     eyebrow: 'Stay close to darshan',
@@ -63,7 +63,7 @@ export const TOPIC_PAGES = {
     ],
   },
   'omkareshwar-bhakt-niwas-booking': {
-    title: 'Omkareshwar Bhakt Niwas Booking | Book on WhatsApp',
+    title: 'Omkareshwar Bhakt Niwas Booking | Shri Gajanan Maharaj Sansthan',
     description: 'Book a room at Bhakt Niwas, Omkareshwar in minutes on WhatsApp. No online payment: we confirm availability and tariff first.',
     h1: 'Omkareshwar Bhakt Niwas room booking',
     eyebrow: 'Simple, direct booking',
@@ -89,7 +89,7 @@ export const TOPIC_PAGES = {
     ],
   },
   'omkareshwar-yatra-plan-2-days': {
-    title: 'Omkareshwar 2 Day Yatra Plan | Darshan & Parikrama',
+    title: 'Omkareshwar 2 Day Yatra Plan | Shri Gajanan Maharaj Sansthan',
     description: 'A simple 2 day Omkareshwar yatra plan: Jyotirlinga darshan, Mamleshwar, Narmada parikrama and where to stay at Bhakt Niwas.',
     h1: 'Omkareshwar yatra plan for 2 days',
     eyebrow: 'Itinerary',
@@ -114,7 +114,7 @@ export const TOPIC_PAGES = {
     ],
   },
   'omkareshwar-jyotirlinga-darshan-timing': {
-    title: 'Omkareshwar Jyotirlinga Darshan Timing & Aarti',
+    title: 'Omkareshwar Darshan Timing & Aarti | Shri Gajanan Maharaj Sansthan',
     description: 'What to know about Omkareshwar Jyotirlinga darshan timing, aarti, best time to go and where to stay. Always confirm timings locally.',
     h1: 'Omkareshwar Jyotirlinga darshan timing and aarti',
     eyebrow: 'Darshan guide',
@@ -140,7 +140,7 @@ export const TOPIC_PAGES = {
     ],
   },
   'family-stay-omkareshwar': {
-    title: 'Family Stay in Omkareshwar | Family & 4 Bed Rooms',
+    title: 'Family Stay in Omkareshwar | Shri Gajanan Maharaj Sansthan',
     description: 'Family-friendly stay in Omkareshwar: 4-bed AC rooms and a large Family Room at Bhakt Niwas with parking and 24x7 check-in.',
     h1: 'Family stay in Omkareshwar',
     eyebrow: 'For families and groups',

@@ -78,13 +78,13 @@ export default function HeroCarousel() {
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-marigold" /> Mamleshwar Rd, Omkareshwar
           </motion.p>
           <h1 className="mt-5 max-w-4xl text-4xl leading-[1.05] sm:text-5xl md:text-6xl [text-shadow:0_4px_40px_#000a]">
-            {'Hotel in Omkareshwar near Temple:'.split(' ').map((w, k) => (
+            {'Shri Gajanan Maharaj Sansthan Omkareshwar:'.split(' ').map((w, k) => (
               <span key={k} className="inline-block overflow-hidden pb-1 align-bottom">
                 <motion.span className="inline-block" initial={{ y: '115%' }} animate={{ y: 0 }} transition={{ duration: 0.9, delay: 0.35 + k * 0.09, ease: [0.22, 1, 0.36, 1] }}>{w}&nbsp;</motion.span>
               </span>
             ))}
             <br />
-            {'Clean AC & Deluxe Rooms'.split(' ').map((w, k) => (
+            {'Bhakt Niwas Hotel & Rooms'.split(' ').map((w, k) => (
               <span key={k} className="inline-block overflow-hidden pb-1 align-bottom">
                 <motion.span className="gold-text inline-block" initial={{ y: '115%' }} animate={{ y: 0 }} transition={{ duration: 0.9, delay: 0.8 + k * 0.1, ease: [0.22, 1, 0.36, 1] }}>{w}&nbsp;</motion.span>
               </span>

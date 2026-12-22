@@ -5,6 +5,9 @@ export const SITE = {
   url: 'https://omkashwarhotel.com',
   name: 'Shri Gajanan Maharaj Sansthan Bhakt Niwas',
   short: 'Bhakt Niwas Omkareshwar',
+  // Primary keyword / brand used in titles and schema.
+  brand: 'Shri Gajanan Maharaj Sansthan Omkareshwar',
+  keywords: 'Shri Gajanan Maharaj Sansthan Omkareshwar, Gajanan Maharaj Sansthan Omkareshwar, Shri Gajanan Maharaj Sansthan Bhakt Niwas, Bhakt Niwas Omkareshwar, hotel in Omkareshwar, Omkareshwar Jyotirlinga stay',
   phone: '+917374012691',
   phoneDisplay: '+91 73740 12691',
   whatsapp: '917374012691',

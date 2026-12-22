@@ -33,8 +33,8 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Hotel in Omkareshwar near Temple | Bhakt Niwas AC Rooms"
-        description="Hotel in Omkareshwar near temple: clean AC & Deluxe rooms at Bhakt Niwas. Family-friendly stay. WhatsApp to book today."
+        title="Shri Gajanan Maharaj Sansthan Omkareshwar | Bhakt Niwas Rooms"
+        description="Shri Gajanan Maharaj Sansthan Omkareshwar Bhakt Niwas: clean AC and non-AC rooms near the Jyotirlinga on Mamleshwar Rd. 24x7 check-in. Book on WhatsApp."
         path="/"
         schema={[hotelSchema(), websiteSchema(), faqSchema(FAQS)]}
       />

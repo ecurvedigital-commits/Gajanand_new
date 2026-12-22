@@ -24,7 +24,7 @@ function Doc({ crumbs, title, seoTitle, description, path, sections }) {
 export function Privacy() {
   const crumbs = [{ name: 'Home', path: '/' }, { name: 'Privacy Policy', path: '/privacy-policy/' }]
   return <Doc crumbs={crumbs} title="Privacy Policy" path="/privacy-policy/"
-    seoTitle="Privacy Policy | Bhakt Niwas Omkareshwar"
+    seoTitle="Privacy Policy | Shri Gajanan Maharaj Sansthan Omkareshwar"
     description="How Bhakt Niwas, Omkareshwar collects, uses and protects guest information for room bookings and enquiries."
     sections={[
       ['Information we collect', 'When you enquire or book, we may receive your name, phone number, travel dates and number of guests, through WhatsApp.'],
@@ -38,7 +38,7 @@ export function Privacy() {
 export function Terms() {
   const crumbs = [{ name: 'Home', path: '/' }, { name: 'Terms and Conditions', path: '/terms-and-conditions/' }]
   return <Doc crumbs={crumbs} title="Terms and Conditions" path="/terms-and-conditions/"
-    seoTitle="Terms and Conditions | Bhakt Niwas Room Booking Omkareshwar"
+    seoTitle="Terms & Conditions | Shri Gajanan Maharaj Sansthan Omkareshwar"
     description="Terms for room reservations at Shri Gajanan Maharaj Sansthan Bhakt Niwas, Omkareshwar: booking, check-in, payment and conduct."
     sections={[
       ['Bookings', 'A room is confirmed only after we confirm availability and the final tariff with you on WhatsApp or by phone.'],

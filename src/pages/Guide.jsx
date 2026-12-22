@@ -20,8 +20,8 @@ export default function Guide() {
   return (
     <>
       <Seo
-        title="Omkareshwar Travel Guide | How to Reach & Where to Stay"
-        description="Plan your Omkareshwar yatra: route from Indore, Ujjain and Khandwa, trains, darshan, parikrama, best season and where to stay."
+        title="Omkareshwar Travel Guide | Shri Gajanan Maharaj Sansthan"
+        description="Omkareshwar yatra guide: routes from Indore, Ujjain, Khandwa, trains, darshan, parikrama and where to stay at Shri Gajanan Maharaj Sansthan Omkareshwar."
         path="/omkareshwar-travel-guide/"
         schema={[{ '@type': 'Article', headline: 'Omkareshwar travel guide', dateModified: SITE.lastmod, author: { '@type': 'Organization', name: SITE.name }, mainEntityOfPage: SITE.url + '/omkareshwar-travel-guide/' }, faqSchema(faqs), hotelSchema(), breadcrumbSchema(crumbs)]}
       />

@@ -17,14 +17,19 @@ export default function Seo({ title, description, path = '/', image, schema = []
         content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'}
       />
       <link rel="canonical" href={url} />
+      <meta name="keywords" content={SITE.keywords} />
+      <meta name="author" content={SITE.brand} />
+      <link rel="alternate" hreflang="en-IN" href={url} />
+      <link rel="alternate" hreflang="x-default" href={url} />
 
       <meta property="og:locale" content="en_IN" />
       <meta property="og:type" content="website" />
-      <meta property="og:site_name" content={SITE.name + ' Omkareshwar'} />
+      <meta property="og:site_name" content={SITE.brand} />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />
       <meta property="og:image" content={img} />
+      <meta property="og:image:alt" content={title} />
       {!image && <meta property="og:image:width" content="1200" />}
       {!image && <meta property="og:image:height" content="630" />}
 
@@ -32,6 +37,7 @@ export default function Seo({ title, description, path = '/', image, schema = []
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={img} />
+      <meta name="twitter:image:alt" content={title} />
 
       {graph.length > 0 && (
         <script type="application/ld+json">
@@ -48,6 +54,9 @@ export const hotelSchema = () => ({
   '@type': 'Hotel',
   '@id': SITE.url + '/#hotel',
   name: SITE.name,
+  alternateName: [SITE.brand, 'Gajanan Maharaj Sansthan Omkareshwar', 'Bhakt Niwas Omkareshwar'],
+  description: 'Bhakt Niwas run by Shri Gajanan Maharaj Sansthan at Omkareshwar, offering AC and non-AC rooms for pilgrims.',
+  parentOrganization: { '@type': 'Organization', name: 'Shri Gajanan Maharaj Sansthan' },
   url: SITE.url + '/',
   telephone: SITE.phone,
   image: abs(SITE.ogImage),
@@ -79,7 +88,8 @@ export const websiteSchema = () => ({
   '@type': 'WebSite',
   '@id': SITE.url + '/#website',
   url: SITE.url + '/',
-  name: SITE.name,
+  name: SITE.brand,
+  alternateName: SITE.name,
   inLanguage: 'en-IN',
 })
 

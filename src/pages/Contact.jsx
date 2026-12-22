@@ -11,8 +11,8 @@ export default function Contact() {
   return (
     <>
       <Seo
-        title="Contact Us & Location | Hotel Booking in Omkareshwar"
-        description="WhatsApp or visit Bhakt Niwas on Mamleshwar Rd, Brahmapuri, Omkareshwar 450554. Book a room for your Omkareshwar darshan."
+        title="Contact Shri Gajanan Maharaj Sansthan Omkareshwar | Bhakt Niwas"
+        description="Contact Shri Gajanan Maharaj Sansthan Omkareshwar: WhatsApp or visit Bhakt Niwas, Mamleshwar Rd, Brahmapuri, Omkareshwar 450554. Book your stay."
         path="/contact-us/"
         schema={[{ '@type': 'ContactPage', name: 'Contact Us', url: SITE.url + '/contact-us/' }, hotelSchema(), breadcrumbSchema(crumbs)]}
       />

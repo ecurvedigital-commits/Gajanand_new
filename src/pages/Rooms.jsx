@@ -13,8 +13,8 @@ export default function Rooms() {
   return (
     <>
       <Seo
-        title="Hotel Rooms in Omkareshwar | AC, Deluxe & Family Rooms"
-        description="Compare AC, deluxe, super deluxe and family rooms at Bhakt Niwas, Omkareshwar. Attached bath, parking, 24x7 check-in. Book on WhatsApp."
+        title="Rooms | Shri Gajanan Maharaj Sansthan Omkareshwar Bhakt Niwas"
+        description="AC, deluxe, super deluxe and family rooms at Shri Gajanan Maharaj Sansthan Omkareshwar Bhakt Niwas. Attached bath, parking, 24x7 check-in. Book on WhatsApp."
         path="/room/"
         schema={[hotelSchema(), roomListSchema(), breadcrumbSchema(crumbs)]}
       />

@@ -10656,7 +10656,7 @@
     "/assets/mukta-latin-700-normal-B651Istf.woff"
   ],
   "node_modules/react-dom/client.js": [
-    "/assets/client-CuGC-YED.js"
+    "/assets/client-1msa-KsQ.js"
   ],
   "node_modules/react-dom/index.js": [
     "/assets/rozha-one-devanagari-400-normal-Dv-vTJ5b.woff2",
@@ -11811,6 +11811,38 @@
     "/assets/mukta-latin-700-normal-B651Istf.woff"
   ],
   "src/components/TrustStrip.jsx": [
+    "/assets/rozha-one-devanagari-400-normal-Dv-vTJ5b.woff2",
+    "/assets/rozha-one-devanagari-400-normal-BcMZXSIE.woff",
+    "/assets/rozha-one-latin-ext-400-normal-BnVbumnU.woff2",
+    "/assets/rozha-one-latin-ext-400-normal-D8M5SLhs.woff",
+    "/assets/rozha-one-latin-400-normal-Dg3_0_Ac.woff2",
+    "/assets/rozha-one-latin-400-normal-nilb3mDA.woff",
+    "/assets/mukta-devanagari-300-normal-BCLW5UwF.woff2",
+    "/assets/mukta-devanagari-300-normal-GCNs_FHk.woff",
+    "/assets/mukta-latin-ext-300-normal-B33ms3Gi.woff2",
+    "/assets/mukta-latin-ext-300-normal-BpSBozGC.woff",
+    "/assets/mukta-latin-300-normal-P_5NAMBS.woff2",
+    "/assets/mukta-latin-300-normal-DutWFcmC.woff",
+    "/assets/mukta-devanagari-400-normal-DFIcfn-0.woff2",
+    "/assets/mukta-devanagari-400-normal-GTtcXJDg.woff",
+    "/assets/mukta-latin-ext-400-normal-CoeaTj-I.woff2",
+    "/assets/mukta-latin-ext-400-normal-DBvoNXLH.woff",
+    "/assets/mukta-latin-400-normal-DXND9OdD.woff2",
+    "/assets/mukta-latin-400-normal-DWf8bB-R.woff",
+    "/assets/mukta-devanagari-600-normal-ZwIvxXFD.woff2",
+    "/assets/mukta-devanagari-600-normal-BiAhF3pR.woff",
+    "/assets/mukta-latin-ext-600-normal-Ct5yuVjv.woff2",
+    "/assets/mukta-latin-ext-600-normal-Ct69NIxf.woff",
+    "/assets/mukta-latin-600-normal-5TtPlXMC.woff2",
+    "/assets/mukta-latin-600-normal-DDl5VSnm.woff",
+    "/assets/mukta-devanagari-700-normal-D240QxyY.woff2",
+    "/assets/mukta-devanagari-700-normal-CWkH65WJ.woff",
+    "/assets/mukta-latin-ext-700-normal-Cf5rBHCJ.woff2",
+    "/assets/mukta-latin-ext-700-normal-CAeWTKjH.woff",
+    "/assets/mukta-latin-700-normal-CI4CvK0O.woff2",
+    "/assets/mukta-latin-700-normal-B651Istf.woff"
+  ],
+  "src/components/WhatsAppIcon.jsx": [
     "/assets/rozha-one-devanagari-400-normal-Dv-vTJ5b.woff2",
     "/assets/rozha-one-devanagari-400-normal-BcMZXSIE.woff",
     "/assets/rozha-one-latin-ext-400-normal-BnVbumnU.woff2",

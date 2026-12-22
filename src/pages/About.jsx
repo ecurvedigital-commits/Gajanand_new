@@ -16,8 +16,8 @@ export default function About() {
   return (
     <>
       <Seo
-        title="About Us | Gajanan Maharaj Sansthan Omkareshwar"
-        description="Learn about Shri Gajanan Maharaj Sansthan and its Bhakt Niwas at Omkareshwar: a peaceful, affordable place for pilgrims to stay beside the Narmada."
+        title="About Shri Gajanan Maharaj Sansthan Omkareshwar | Bhakt Niwas"
+        description="About Shri Gajanan Maharaj Sansthan Omkareshwar and its Bhakt Niwas: a peaceful, affordable place for pilgrims to stay beside the Narmada."
         path="/about-us/"
         schema={[{ '@type': 'AboutPage', name: 'About Us', url: SITE.url + '/about-us/' }, hotelSchema(), breadcrumbSchema(crumbs)]}
       />

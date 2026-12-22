@@ -24,8 +24,8 @@ export default function Gallery() {
   return (
     <>
       <Seo
-        title="Photo Gallery | Bhakt Niwas Omkareshwar"
-        description="Photos of the rooms, premises and Narmada surroundings at Shri Gajanan Maharaj Sansthan Bhakt Niwas, Omkareshwar."
+        title="Photo Gallery | Shri Gajanan Maharaj Sansthan Omkareshwar"
+        description="Photos of rooms, temple, gardens and Narmada surroundings at Shri Gajanan Maharaj Sansthan Omkareshwar Bhakt Niwas."
         path="/gallery/"
         schema={[{ '@type': 'ImageGallery', name: 'Bhakt Niwas Omkareshwar gallery', url: SITE.url + '/gallery/' }, breadcrumbSchema(crumbs)]}
       />
